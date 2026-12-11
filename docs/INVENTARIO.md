@@ -469,3 +469,8 @@ Uma sessão que roda o programa interativo de outra IA no terminal, na pasta do 
 - A caixa de commit (resumo, descrição, amend, o botão e o autor) fica entre o topo e a lista de arquivos.
 - Clicar num projeto (o nome na barra lateral, o aviso do projeto sem sessão, a tela Escolha um projeto, o fim do
   clone) tira da tela toda a conversa maximizada, para a IDE com os arquivos aparecer sem abrir uma conversa.
+
+## Cor do git nas abas (0.1.43)
+
+- A aba de um arquivo alterado tem a cor do git dele, a mesma da árvore (modificado, novo, apagado, conflito), como no
+  VS Code; nas abas que não estão à vista, a cor fica um pouco mais fraca. Depois do commit, volta à cor de sempre.
